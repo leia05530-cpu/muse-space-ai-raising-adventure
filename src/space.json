@@ -1,0 +1,8 @@
+{
+  "description": "AI角色自动生活观察、出门冒险CG语音地图、互动小游戏。",
+  "entry": "client/dist/index.html",
+  "name": "AI育成观察与冒险地图",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "ai-raising-adventure"
+}

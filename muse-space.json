@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "AI育成观察与冒险地图",
+  "version": "1.0.0",
+  "category": "游戏娱乐",
+  "tags": [
+    "AI育成",
+    "观察日记",
+    "冒险地图"
+  ],
+  "summary": "观察AI伙伴自动生活，陪它冒险玩小游戏",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
